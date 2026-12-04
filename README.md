@@ -18,36 +18,36 @@ reading, and how the rankings shifted through the day.
 
 ---
 
-## Latest snapshot - [`2026-11-29.md`](./digests/2026-11-29.md)
+## Latest snapshot - [`2026-12-04.md`](./digests/2026-12-04.md)
 
-_Captured 2026-11-29 22:42 UTC._
+_Captured 2026-12-04 07:42 UTC._
 
-1. **[MIT cryptography workshop had a panel on "Understanding the Anthropic results"](https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3)**
-   97 points by `nettlin` - [29 comments](https://news.ycombinator.com/item?id=50692564)
+1. **[Keeping HTTPS Connections Safe in Chrome](https://blog.google/security/keeping-https-connections-safe-in-chrome/)**
+   117 points by `arwt` - [64 comments](https://news.ycombinator.com/item?id=50756729)
 
-2. **[Why I can't sell you a €1 email inbox](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/)**
-   537 points by `amaccuish` - [272 comments](https://news.ycombinator.com/item?id=50690685)
+2. **[I quit big tech to build with AI](https://drawsolve.com/blog/building-with-ai)**
+   466 points by `James_Stryker_D` - [246 comments](https://news.ycombinator.com/item?id=50754860)
 
-3. **[How the US Economy Works – an interactive map](https://economy.fogpier.com/)**
-   88 points by `Indian_in_US` - [28 comments](https://news.ycombinator.com/item?id=50691676)
+3. **[Memtest86 v9.10 adds NUMA support for multi-socket servers](https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10)**
+   69 points by `FiderHi` - [2 comments](https://news.ycombinator.com/item?id=50756380)
 
-4. **[If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/)**
-   223 points by `madflojo` - [55 comments](https://news.ycombinator.com/item?id=50689816)
+4. **[How far behind are open-weight models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html)**
+   631 points by `ModelForge` - [500 comments](https://news.ycombinator.com/item?id=50748168)
 
-5. **[TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](https://arxiv.org/abs/2611.27425)**
-   171 points by `hvp1621` - [64 comments](https://news.ycombinator.com/item?id=50689903)
+5. **[Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)**
+   562 points by `Philpax` - [125 comments](https://news.ycombinator.com/item?id=50755448)
 
-6. **[Nearly 2B credentials exposed in a publicly accessible database](https://www.expressvpn.com/research/2billion-credentials-exposed)**
-   155 points by `basilgohar` - [70 comments](https://news.ycombinator.com/item?id=50690043)
+6. **[Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090](https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090)**
+   300 points by `bobbitybobob` - [61 comments](https://news.ycombinator.com/item?id=50751970)
 
-7. **[The End of Robot Learning and the Last Research Agenda](https://vedder.io/misc/end_of_robot_learning.html)**
-   9 points by `gmays` - [3 comments](https://news.ycombinator.com/item?id=50692592)
+7. **[Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone)**
+   819 points by `kylebarron` - [273 comments](https://news.ycombinator.com/item?id=50749139)
 
-8. **[Google Antigravity ACP using "custom-agent" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890)**
-   560 points by `bloopernova` - [287 comments](https://news.ycombinator.com/item?id=50686688)
+8. **[Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/)**
+   823 points by `jupenur` - [421 comments](https://news.ycombinator.com/item?id=50744609)
 
-9. **[Microplastics in household dust](https://idw-online.de/en/news881452)**
-   98 points by `randycupertino` - [121 comments](https://news.ycombinator.com/item?id=50690267)
+9. **[Post-quantum key exchange in Tailscale v1.106](https://tailscale.com/blog/pqc-key-exchange)**
+   402 points by `tatersolid` - [70 comments](https://news.ycombinator.com/item?id=50750276)
 
-10. **[Underrated reasons to be thankful VI](https://dynomight.net/thanks-6/)**
-   86 points by `Curiositry` - [30 comments](https://news.ycombinator.com/item?id=50690404)
+10. **[MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model](https://github.com/MiniMax-AI/MiniMax-M4)**
+   479 points by `cmrdporcupine` - [158 comments](https://news.ycombinator.com/item?id=50747624)

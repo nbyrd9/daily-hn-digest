@@ -18,36 +18,36 @@ reading, and how the rankings shifted through the day.
 
 ---
 
-## Latest snapshot - [`2026-12-04.md`](./digests/2026-12-04.md)
+## Latest snapshot - [`2026-12-07.md`](./digests/2026-12-07.md)
 
-_Captured 2026-12-04 07:42 UTC._
+_Captured 2026-12-07 02:47 UTC._
 
-1. **[Keeping HTTPS Connections Safe in Chrome](https://blog.google/security/keeping-https-connections-safe-in-chrome/)**
-   117 points by `arwt` - [64 comments](https://news.ycombinator.com/item?id=50756729)
+1. **[Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en)**
+   801 points by `iamjs` - [295 comments](https://news.ycombinator.com/item?id=50784883)
 
-2. **[I quit big tech to build with AI](https://drawsolve.com/blog/building-with-ai)**
-   466 points by `James_Stryker_D` - [246 comments](https://news.ycombinator.com/item?id=50754860)
+2. **[Anonymous Lean proof of resolution of singularities](https://www.math.ias.edu/~bhatt/resolutions/index.html)**
+   32 points by `fireflysentinel` - [8 comments](https://news.ycombinator.com/item?id=50790089)
 
-3. **[Memtest86 v9.10 adds NUMA support for multi-socket servers](https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10)**
-   69 points by `FiderHi` - [2 comments](https://news.ycombinator.com/item?id=50756380)
+3. **[Open source firmware for MediaTek MT7601U USB WiFi cards](https://github.com/matu6968/open-mt7601u-fw)**
+   110 points by `mateusz6768` - [31 comments](https://news.ycombinator.com/item?id=50788025)
 
-4. **[How far behind are open-weight models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html)**
-   631 points by `ModelForge` - [500 comments](https://news.ycombinator.com/item?id=50748168)
+4. **[Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/)**
+   439 points by `thetrustworthy` - [74 comments](https://news.ycombinator.com/item?id=50785014)
 
-5. **[Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)**
-   562 points by `Philpax` - [125 comments](https://news.ycombinator.com/item?id=50755448)
+5. **[NSA weighing restrictions on AI-powered cryptography work](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/)**
+   163 points by `m-hodges` - [139 comments](https://news.ycombinator.com/item?id=50787397)
 
-6. **[Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090](https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090)**
-   300 points by `bobbitybobob` - [61 comments](https://news.ycombinator.com/item?id=50751970)
+6. **[I randomly started caring about coconut water](https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html)**
+   344 points by `mcbobgorge` - [221 comments](https://news.ycombinator.com/item?id=50716851)
 
-7. **[Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone)**
-   819 points by `kylebarron` - [273 comments](https://news.ycombinator.com/item?id=50749139)
+7. **[Show HN: German Enigma Machine Walkthrough](https://raemond.com/enigma/)**
+   79 points by `stingrae` - [8 comments](https://news.ycombinator.com/item?id=50788058)
 
-8. **[Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/)**
-   823 points by `jupenur` - [421 comments](https://news.ycombinator.com/item?id=50744609)
+8. **[LLM UI smells and how to avoid them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb)**
+   774 points by `supermatt` - [283 comments](https://news.ycombinator.com/item?id=50783703)
 
-9. **[Post-quantum key exchange in Tailscale v1.106](https://tailscale.com/blog/pqc-key-exchange)**
-   402 points by `tatersolid` - [70 comments](https://news.ycombinator.com/item?id=50750276)
+9. **[A Wave of Data Leaks in Japan Comes from a Single Marketing Tool](https://unseen-japan.com/karte-data-leak-japan-banks/)**
+   32 points by `gnabgib` - [5 comments](https://news.ycombinator.com/item?id=50788834)
 
-10. **[MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model](https://github.com/MiniMax-AI/MiniMax-M4)**
-   479 points by `cmrdporcupine` - [158 comments](https://news.ycombinator.com/item?id=50747624)
+10. **[Mt. Gox still hasn't finished paying creditors, 12 years on](https://blog.everstrike.io/mt-gox-repayment-timeline/)**
+   268 points by `martin_hansen` - [181 comments](https://news.ycombinator.com/item?id=50784058)

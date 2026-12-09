@@ -18,36 +18,36 @@ reading, and how the rankings shifted through the day.
 
 ---
 
-## Latest snapshot - [`2026-12-07.md`](./digests/2026-12-07.md)
+## Latest snapshot - [`2026-12-09.md`](./digests/2026-12-09.md)
 
-_Captured 2026-12-07 02:47 UTC._
+_Captured 2026-12-09 01:22 UTC._
 
-1. **[Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en)**
-   801 points by `iamjs` - [295 comments](https://news.ycombinator.com/item?id=50784883)
+1. **[Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)**
+   824 points by `ollin` - [405 comments](https://news.ycombinator.com/item?id=50810966)
 
-2. **[Anonymous Lean proof of resolution of singularities](https://www.math.ias.edu/~bhatt/resolutions/index.html)**
-   32 points by `fireflysentinel` - [8 comments](https://news.ycombinator.com/item?id=50790089)
+2. **[Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html)**
+   183 points by `tptacek` - [63 comments](https://news.ycombinator.com/item?id=50813672)
 
-3. **[Open source firmware for MediaTek MT7601U USB WiFi cards](https://github.com/matu6968/open-mt7601u-fw)**
-   110 points by `mateusz6768` - [31 comments](https://news.ycombinator.com/item?id=50788025)
+3. **[Vega](https://www.nianticspatial.com/blog/vega)**
+   267 points by `lnivlac` - [71 comments](https://news.ycombinator.com/item?id=50813095)
 
-4. **[Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/)**
-   439 points by `thetrustworthy` - [74 comments](https://news.ycombinator.com/item?id=50785014)
+4. **[On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end)**
+   647 points by `encyclopedism` - [471 comments](https://news.ycombinator.com/item?id=50809071)
 
-5. **[NSA weighing restrictions on AI-powered cryptography work](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/)**
-   163 points by `m-hodges` - [139 comments](https://news.ycombinator.com/item?id=50787397)
+5. **[State of AI, 2026](https://openrouter.ai/state-of-ai/2026)**
+   294 points by `vinhnx` - [112 comments](https://news.ycombinator.com/item?id=50810899)
 
-6. **[I randomly started caring about coconut water](https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html)**
-   344 points by `mcbobgorge` - [221 comments](https://news.ycombinator.com/item?id=50716851)
+6. **[After the Lead Detonation in Iowa](https://www.science.org/content/blog-post/after-lead-detonation-iowa)**
+   282 points by `maxall4` - [168 comments](https://news.ycombinator.com/item?id=50814491)
 
-7. **[Show HN: German Enigma Machine Walkthrough](https://raemond.com/enigma/)**
-   79 points by `stingrae` - [8 comments](https://news.ycombinator.com/item?id=50788058)
+7. **[The Long-Haul Legend of Mudflap Girl, the Busty Goddess of the Road (2021)](https://melmagazine.com/en-us/story/mudflap-girl)**
+   14 points by `NaOH` - [0 comments](https://news.ycombinator.com/item?id=50765947)
 
-8. **[LLM UI smells and how to avoid them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb)**
-   774 points by `supermatt` - [283 comments](https://news.ycombinator.com/item?id=50783703)
+8. **[The New Autodidacts](https://yalereview.org/article/charlie-tyson-new-autodidacts)**
+   103 points by `samclemens` - [52 comments](https://news.ycombinator.com/item?id=50804628)
 
-9. **[A Wave of Data Leaks in Japan Comes from a Single Marketing Tool](https://unseen-japan.com/karte-data-leak-japan-banks/)**
-   32 points by `gnabgib` - [5 comments](https://news.ycombinator.com/item?id=50788834)
+9. **[Why did big pharmaceutical companies abandon antibiotics?](https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies)**
+   84 points by `Brajeshwar` - [58 comments](https://news.ycombinator.com/item?id=50773150)
 
-10. **[Mt. Gox still hasn't finished paying creditors, 12 years on](https://blog.everstrike.io/mt-gox-repayment-timeline/)**
-   268 points by `martin_hansen` - [181 comments](https://news.ycombinator.com/item?id=50784058)
+10. **[Life has seven secrets but I can only remember one at a time](https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can)**
+   195 points by `rafaelc` - [69 comments](https://news.ycombinator.com/item?id=50810573)

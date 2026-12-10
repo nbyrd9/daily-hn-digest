@@ -18,36 +18,36 @@ reading, and how the rankings shifted through the day.
 
 ---
 
-## Latest snapshot - [`2026-12-09.md`](./digests/2026-12-09.md)
+## Latest snapshot - [`2026-12-10.md`](./digests/2026-12-10.md)
 
-_Captured 2026-12-09 01:22 UTC._
+_Captured 2026-12-10 05:49 UTC._
 
-1. **[Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)**
-   824 points by `ollin` - [405 comments](https://news.ycombinator.com/item?id=50810966)
+1. **[Meta's Universal Brain Model: one encoder for five brain devices, 113k hours](https://github.com/facebookresearch/universal-brain)**
+   132 points by `wondersky` - [60 comments](https://news.ycombinator.com/item?id=50832741)
 
-2. **[Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html)**
-   183 points by `tptacek` - [63 comments](https://news.ycombinator.com/item?id=50813672)
+2. **[The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/)**
+   907 points by `charlieok` - [355 comments](https://news.ycombinator.com/item?id=50826306)
 
-3. **[Vega](https://www.nianticspatial.com/blog/vega)**
-   267 points by `lnivlac` - [71 comments](https://news.ycombinator.com/item?id=50813095)
+3. **[Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)](https://www.fortiguard.com/psirt/FG-IR-26-290)**
+   117 points by `wondersky` - [24 comments](https://news.ycombinator.com/item?id=50831882)
 
-4. **[On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end)**
-   647 points by `encyclopedism` - [471 comments](https://news.ycombinator.com/item?id=50809071)
+4. **[Olo – A whole desktop for Linux, in the spirit of BeOS](https://olo-desktop.com/)**
+   322 points by `akka47` - [161 comments](https://news.ycombinator.com/item?id=50829167)
 
-5. **[State of AI, 2026](https://openrouter.ai/state-of-ai/2026)**
-   294 points by `vinhnx` - [112 comments](https://news.ycombinator.com/item?id=50810899)
+5. **[Run iOS 27 as an App on Android](https://github.com/tiann/iDroid)**
+   15 points by `jeswin` - [0 comments](https://news.ycombinator.com/item?id=50833569)
 
-6. **[After the Lead Detonation in Iowa](https://www.science.org/content/blog-post/after-lead-detonation-iowa)**
-   282 points by `maxall4` - [168 comments](https://news.ycombinator.com/item?id=50814491)
+6. **[Surviving the RAMpocalypse: swap, zram and zswap on Linux](https://blog.bosscher.ch/posts/linux_memory_hierarchy/)**
+   46 points by `LaurensBER` - [11 comments](https://news.ycombinator.com/item?id=50807851)
 
-7. **[The Long-Haul Legend of Mudflap Girl, the Busty Goddess of the Road (2021)](https://melmagazine.com/en-us/story/mudflap-girl)**
-   14 points by `NaOH` - [0 comments](https://news.ycombinator.com/item?id=50765947)
+7. **[Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW)**
+   131 points by `wondersky` - [61 comments](https://news.ycombinator.com/item?id=50831338)
 
-8. **[The New Autodidacts](https://yalereview.org/article/charlie-tyson-new-autodidacts)**
-   103 points by `samclemens` - [52 comments](https://news.ycombinator.com/item?id=50804628)
+8. **[Toaster – turns whatever's playing into live Strudel code](https://toaster.locust.lol)**
+   22 points by `Aryon111` - [3 comments](https://news.ycombinator.com/item?id=50804005)
 
-9. **[Why did big pharmaceutical companies abandon antibiotics?](https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies)**
-   84 points by `Brajeshwar` - [58 comments](https://news.ycombinator.com/item?id=50773150)
+9. **[US draft law that could restrict publication of open weights AI models [pdf]](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf)**
+   96 points by `freakynit` - [30 comments](https://news.ycombinator.com/item?id=50833479)
 
-10. **[Life has seven secrets but I can only remember one at a time](https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can)**
-   195 points by `rafaelc` - [69 comments](https://news.ycombinator.com/item?id=50810573)
+10. **[Show HN: Ultra-wideband pt. 1 – how it works](https://awill.co/uwb-pt1)**
+   4 points by `aaronw122` - [0 comments](https://news.ycombinator.com/item?id=50833907)

@@ -18,36 +18,36 @@ reading, and how the rankings shifted through the day.
 
 ---
 
-## Latest snapshot - [`2026-12-17.md`](./digests/2026-12-17.md)
+## Latest snapshot - [`2026-12-18.md`](./digests/2026-12-18.md)
 
-_Captured 2026-12-17 08:14 UTC._
+_Captured 2026-12-18 08:20 UTC._
 
-1. **[Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980)**
-   1333 points by `slopinthebag` - [530 comments](https://news.ycombinator.com/item?id=50927980)
+1. **[The Hacker News community in your city](https://meet.hn)**
+   260 points by `so-cal-schemer` - [65 comments](https://news.ycombinator.com/item?id=50947153)
 
-2. **[The end of Anna's Archive](https://annas-archive.gl/)**
-   2995 points by `jarboot` - [725 comments](https://news.ycombinator.com/item?id=50924202)
+2. **[NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card](https://github.com/jonathanmuller/NoModem)**
+   118 points by `goodburb` - [23 comments](https://news.ycombinator.com/item?id=50947421)
 
-3. **[Own Your Phone](https://www.ownyourphone.org/)**
-   1097 points by `todsacerdoti` - [291 comments](https://news.ycombinator.com/item?id=50925154)
+3. **[Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/)**
+   1294 points by `terramex` - [330 comments](https://news.ycombinator.com/item?id=50940325)
 
-4. **[Linux privilege escalation on every kernel from v4.20](https://seclists.org/oss-sec/2026/q4/1214)**
-   353 points by `MarcScott` - [128 comments](https://news.ycombinator.com/item?id=50928210)
+4. **[Open-source ~30 MB Go alternative to OpenAI Skydive](https://github.com/web-casa/divemakeup)**
+   65 points by `bigwhite` - [30 comments](https://news.ycombinator.com/item?id=50947359)
 
-5. **[2027 is prime year](https://community.wolfram.com/t/2027-is-prime-year/28811)**
-   19 points by `antononcube` - [3 comments](https://news.ycombinator.com/item?id=50877720)
+5. **[Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake)**
+   1466 points by `laurex` - [402 comments](https://news.ycombinator.com/item?id=50936183)
 
-6. **[Windscribe Is Leaving Canada](https://windscribe.com/blog/windscribe-is-leaving-canada/)**
-   370 points by `sdko` - [60 comments](https://news.ycombinator.com/item?id=50926931)
+6. **[Gmail "Send as" for third-party accounts is staying](https://support.google.com/mail/answer/17101213?hl=en)**
+   265 points by `nreece` - [115 comments](https://news.ycombinator.com/item?id=50931799)
 
-7. **[FreeBSD 15.2](https://www.freebsd.org/releases/15.2R/relnotes/)**
-   66 points by `kev009` - [12 comments](https://news.ycombinator.com/item?id=50900902)
+7. **[Internet Friends](https://xkcd.com/3338/)**
+   2643 points by `bergie` - [544 comments](https://news.ycombinator.com/item?id=50924121)
 
-8. **[PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'](https://www.pgbouncer.org/changelog.html#pgbouncer-126x)**
-   162 points by `wondersky` - [28 comments](https://news.ycombinator.com/item?id=50928992)
+8. **[Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0)**
+   907 points by `wondersky` - [528 comments](https://news.ycombinator.com/item?id=50936753)
 
-9. **[Typography of Neon Genesis Evangelion (2019)](https://fontsinuse.com/uses/28760/neon-genesis-evangelion)**
-   31 points by `Ariarule` - [0 comments](https://news.ycombinator.com/item?id=50866380)
+9. **[Keycloak authentication bypass/account takeover vulnerability](https://nvd.nist.gov/vuln/detail/cve-2026-127227)**
+   357 points by `mahmoudimus` - [104 comments](https://news.ycombinator.com/item?id=50942394)
 
-10. **[Tapping Don't Allow did not stop an app from accessing camera in iOS](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/)**
-   432 points by `MrFinch` - [124 comments](https://news.ycombinator.com/item?id=50924548)
+10. **[Formally Verifying Signal's Security at the Machine-Code Level](https://arxiv.org/abs/2612.26424)**
+   72 points by `matt_d` - [19 comments](https://news.ycombinator.com/item?id=50946331)

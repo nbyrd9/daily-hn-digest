@@ -20,34 +20,34 @@ reading, and how the rankings shifted through the day.
 
 ## Latest snapshot - [`2026-12-19.md`](./digests/2026-12-19.md)
 
-_Captured 2026-12-19 08:08 UTC._
+_Captured 2026-12-19 13:45 UTC._
 
-1. **[42% of websites that accepted "Reject all" still loaded trackers](https://opendingo.com/research/2026-11-popular-websites)**
-   169 points by `ravipatib` - [80 comments](https://news.ycombinator.com/item?id=50961743)
+1. **[Wix refunded my com domain transfer, locked my account, and now claims ownership](https://news.ycombinator.com/item?id=50962809)**
+   470 points by `0-day` - [110 comments](https://news.ycombinator.com/item?id=50962809)
 
-2. **[Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research)**
-   470 points by `surprisetalk` - [469 comments](https://news.ycombinator.com/item?id=50960304)
+2. **[What Happened to 3dfx](https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/)**
+   80 points by `ibobev` - [40 comments](https://news.ycombinator.com/item?id=50920154)
 
 3. **[Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/)**
-   1073 points by `rendx` - [304 comments](https://news.ycombinator.com/item?id=50955002)
+   1275 points by `rendx` - [344 comments](https://news.ycombinator.com/item?id=50955002)
 
 4. **[Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer)**
-   497 points by `giancarlostoro` - [155 comments](https://news.ycombinator.com/item?id=50957517)
+   620 points by `giancarlostoro` - [182 comments](https://news.ycombinator.com/item?id=50957517)
 
 5. **[Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html)**
-   192 points by `cwaffles` - [98 comments](https://news.ycombinator.com/item?id=50960211)
+   313 points by `cwaffles` - [173 comments](https://news.ycombinator.com/item?id=50960211)
 
-6. **[Ask HN: How can one help improve open models?](https://news.ycombinator.com/item?id=50960937)**
-   189 points by `qwertyforce` - [55 comments](https://news.ycombinator.com/item?id=50960937)
+6. **[The Wastefulness of Tech](https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/)**
+   4 points by `ExMachina73` - [0 comments](https://news.ycombinator.com/item?id=50964784)
 
-7. **[Redis confirms GitHub breach: Hijacked accounts hit signing key](https://knoxcall.com/blog/article/redis-github-breach-package-signing-key)**
-   254 points by `MadrasThorn` - [99 comments](https://news.ycombinator.com/item?id=50957204)
+7. **[The Missing IBM Slides](https://mylesmarino.com/posts/ibm)**
+   105 points by `tjwds` - [8 comments](https://news.ycombinator.com/item?id=50919853)
 
-8. **[New versions of CockroachDB are going to be closed source](https://www.cockroachlabs.com/blog/source-code-protection/)**
-   332 points by `aghuang` - [201 comments](https://news.ycombinator.com/item?id=50957123)
+8. **[PureDarwin 2026.12: A Fresh Start](https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html)**
+   58 points by `nateb2022` - [9 comments](https://news.ycombinator.com/item?id=50915267)
 
-9. **[Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)](https://github.com/V3sr/chonk.cpp)**
-   289 points by `V3sr` - [86 comments](https://news.ycombinator.com/item?id=50956530)
+9. **[GTA VI Now Playable at 30 FPS on Linux](https://portwatch-vi.xyz/)**
+   538 points by `notfried` - [454 comments](https://news.ycombinator.com/item?id=50957790)
 
 10. **[Gitlab.com now supports post-quantum SSH keys](https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/)**
-   47 points by `kuahyeow` - [3 comments](https://news.ycombinator.com/item?id=50961089)
+   157 points by `kuahyeow` - [18 comments](https://news.ycombinator.com/item?id=50961089)

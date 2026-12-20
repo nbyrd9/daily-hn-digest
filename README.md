@@ -18,36 +18,36 @@ reading, and how the rankings shifted through the day.
 
 ---
 
-## Latest snapshot - [`2026-12-19.md`](./digests/2026-12-19.md)
+## Latest snapshot - [`2026-12-20.md`](./digests/2026-12-20.md)
 
-_Captured 2026-12-19 19:05 UTC._
+_Captured 2026-12-20 00:49 UTC._
 
-1. **[Mitnc – MIT for everyone except Anthropic license](https://github.com/the-shop/mitnc)**
-   799 points by `grej` - [241 comments](https://news.ycombinator.com/item?id=50966598)
+1. **[Don't pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html)**
+   295 points by `lukasschwab` - [152 comments](https://news.ycombinator.com/item?id=50971112)
 
-2. **[Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code](https://news.ycombinator.com/item?id=50968353)**
-   72 points by `f6v` - [22 comments](https://news.ycombinator.com/item?id=50968353)
+2. **[Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353)**
+   1008 points by `f6v` - [348 comments](https://news.ycombinator.com/item?id=50968353)
 
-3. **[Brilliant Computer Chip Diné Weaving](http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html)**
-   33 points by `todsacerdoti` - [5 comments](https://news.ycombinator.com/item?id=50967977)
+3. **[What code looks like when you're blind](https://quin.fyi/posts/what-code-looks-like.html)**
+   176 points by `mwcampbell` - [28 comments](https://news.ycombinator.com/item?id=50965110)
 
-4. **[UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975](https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her)**
-   242 points by `gnabgib` - [127 comments](https://news.ycombinator.com/item?id=50928555)
+4. **[Woman experienced 'hibernation-like' state in winter for more than 30 years](https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter)**
+   170 points by `thunderbong` - [86 comments](https://news.ycombinator.com/item?id=50961166)
 
-5. **[Capitalism and Inefficient Consumption](https://drafts.interfluidity.com/2026/12/15/capitalism-and-inefficient-consumption/index.html)**
-   25 points by `momentmaker` - [7 comments](https://news.ycombinator.com/item?id=50968231)
+5. **[City Wikis could make the internet kinda fun again](https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again)**
+   141 points by `cookmeplox` - [41 comments](https://news.ycombinator.com/item?id=50955613)
 
-6. **[Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497)**
-   1102 points by `fauigerzigerk` - [443 comments](https://news.ycombinator.com/item?id=50965083)
+6. **[Notes from atop the A.I. summit](https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm)**
+   118 points by `jashkenas` - [55 comments](https://news.ycombinator.com/item?id=50951469)
 
-7. **[Low Tech Webring Directory](https://emreed.net/LowTech_Directory)**
-   56 points by `ohjeez` - [14 comments](https://news.ycombinator.com/item?id=50966622)
+7. **[Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel](https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html)**
+   61 points by `embedding-shape` - [3 comments](https://news.ycombinator.com/item?id=50969462)
 
-8. **[The Wastefulness of Tech](https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/)**
-   351 points by `ExMachina73` - [228 comments](https://news.ycombinator.com/item?id=50964784)
+8. **[FLAME: Modified LAME MP3 encoder](https://github.com/marcoarment/flame)**
+   103 points by `josephduffy` - [35 comments](https://news.ycombinator.com/item?id=50945868)
 
-9. **[Wix refunded my com domain transfer, locked my account, and now claims ownership](https://news.ycombinator.com/item?id=50962809)**
-   864 points by `0-day` - [266 comments](https://news.ycombinator.com/item?id=50962809)
+9. **[Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497)**
+   1945 points by `fauigerzigerk` - [686 comments](https://news.ycombinator.com/item?id=50965083)
 
-10. **[Self-hosting your own media considered harmful according to YouTube (2025)](https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/)**
-   161 points by `ohy` - [46 comments](https://news.ycombinator.com/item?id=50966333)
+10. **[Brilliant computer chip Diné weaving](http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html)**
+   128 points by `todsacerdoti` - [19 comments](https://news.ycombinator.com/item?id=50967977)

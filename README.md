@@ -20,34 +20,34 @@ reading, and how the rankings shifted through the day.
 
 ## Latest snapshot - [`2026-12-20.md`](./digests/2026-12-20.md)
 
-_Captured 2026-12-20 00:49 UTC._
+_Captured 2026-12-20 07:57 UTC._
 
-1. **[Don't pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html)**
-   295 points by `lukasschwab` - [152 comments](https://news.ycombinator.com/item?id=50971112)
+1. **[Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash)**
+   304 points by `ethicsNotFound` - [124 comments](https://news.ycombinator.com/item?id=50972876)
 
 2. **[Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353)**
-   1008 points by `f6v` - [348 comments](https://news.ycombinator.com/item?id=50968353)
+   1377 points by `f6v` - [436 comments](https://news.ycombinator.com/item?id=50968353)
 
-3. **[What code looks like when you're blind](https://quin.fyi/posts/what-code-looks-like.html)**
-   176 points by `mwcampbell` - [28 comments](https://news.ycombinator.com/item?id=50965110)
+3. **[The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q](https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture)**
+   223 points by `aghuang` - [181 comments](https://news.ycombinator.com/item?id=50972208)
 
-4. **[Woman experienced 'hibernation-like' state in winter for more than 30 years](https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter)**
-   170 points by `thunderbong` - [86 comments](https://news.ycombinator.com/item?id=50961166)
+4. **[The reconstructed Simula 1986 standard is now available](https://news.ycombinator.com/item?id=50929628)**
+   12 points by `Rochus` - [0 comments](https://news.ycombinator.com/item?id=50929628)
 
-5. **[City Wikis could make the internet kinda fun again](https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again)**
-   141 points by `cookmeplox` - [41 comments](https://news.ycombinator.com/item?id=50955613)
+5. **[Don't pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html)**
+   704 points by `lukasschwab` - [327 comments](https://news.ycombinator.com/item?id=50971112)
 
-6. **[Notes from atop the A.I. summit](https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm)**
-   118 points by `jashkenas` - [55 comments](https://news.ycombinator.com/item?id=50951469)
+6. **[What code looks like when you're blind](https://quin.fyi/posts/what-code-looks-like.html)**
+   331 points by `mwcampbell` - [40 comments](https://news.ycombinator.com/item?id=50965110)
 
-7. **[Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel](https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html)**
-   61 points by `embedding-shape` - [3 comments](https://news.ycombinator.com/item?id=50969462)
+7. **[AMD's Venice SoC: Navigating the Data Canals](https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data)**
+   45 points by `zdw` - [7 comments](https://news.ycombinator.com/item?id=50973175)
 
-8. **[FLAME: Modified LAME MP3 encoder](https://github.com/marcoarment/flame)**
-   103 points by `josephduffy` - [35 comments](https://news.ycombinator.com/item?id=50945868)
+8. **[Woman experienced 'hibernation-like' state in winter for more than 30 years](https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter)**
+   305 points by `thunderbong` - [152 comments](https://news.ycombinator.com/item?id=50961166)
 
-9. **[Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497)**
-   1945 points by `fauigerzigerk` - [686 comments](https://news.ycombinator.com/item?id=50965083)
+9. **[City Wikis could make the internet kinda fun again](https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again)**
+   256 points by `cookmeplox` - [83 comments](https://news.ycombinator.com/item?id=50955613)
 
-10. **[Brilliant computer chip Diné weaving](http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html)**
-   128 points by `todsacerdoti` - [19 comments](https://news.ycombinator.com/item?id=50967977)
+10. **[Notes from atop the A.I. summit](https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm)**
+   256 points by `jashkenas` - [149 comments](https://news.ycombinator.com/item?id=50951469)

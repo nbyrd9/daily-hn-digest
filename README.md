@@ -18,36 +18,36 @@ reading, and how the rankings shifted through the day.
 
 ---
 
-## Latest snapshot - [`2026-12-20.md`](./digests/2026-12-20.md)
+## Latest snapshot - [`2026-12-22.md`](./digests/2026-12-22.md)
 
-_Captured 2026-12-20 07:57 UTC._
+_Captured 2026-12-22 19:13 UTC._
 
-1. **[Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash)**
-   304 points by `ethicsNotFound` - [124 comments](https://news.ycombinator.com/item?id=50972876)
+1. **[Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/)**
+   742 points by `notfried` - [143 comments](https://news.ycombinator.com/item?id=51008586)
 
-2. **[Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353)**
-   1377 points by `f6v` - [436 comments](https://news.ycombinator.com/item?id=50968353)
+2. **[Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?](https://www.garygitton.com/notes/rattle-lineage-audit)**
+   155 points by `garygitton` - [61 comments](https://news.ycombinator.com/item?id=51010508)
 
-3. **[The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q](https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture)**
-   223 points by `aghuang` - [181 comments](https://news.ycombinator.com/item?id=50972208)
+3. **[Cyberattack Forces Japan's Suntory to Halt Alcohol, Food Shipments](https://japannews.yomiuri.co.jp/business/companies/20261211-363556/)**
+   54 points by `mushstory` - [12 comments](https://news.ycombinator.com/item?id=51010736)
 
-4. **[The reconstructed Simula 1986 standard is now available](https://news.ycombinator.com/item?id=50929628)**
-   12 points by `Rochus` - [0 comments](https://news.ycombinator.com/item?id=50929628)
+4. **[Ask HN: Are you going to stop using Claude at work?](https://news.ycombinator.com/item?id=51010756)**
+   97 points by `iamdamian` - [48 comments](https://news.ycombinator.com/item?id=51010756)
 
-5. **[Don't pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html)**
-   704 points by `lukasschwab` - [327 comments](https://news.ycombinator.com/item?id=50971112)
+5. **[Endometriosis: A cancer-like phenomenon](https://www.intechopen.com/chapters/1241764)**
+   387 points by `Topfi` - [106 comments](https://news.ycombinator.com/item?id=51006911)
 
-6. **[What code looks like when you're blind](https://quin.fyi/posts/what-code-looks-like.html)**
-   331 points by `mwcampbell` - [40 comments](https://news.ycombinator.com/item?id=50965110)
+6. **[Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)**
+   1541 points by `hoodied` - [463 comments](https://news.ycombinator.com/item?id=51002442)
 
-7. **[AMD's Venice SoC: Navigating the Data Canals](https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data)**
-   45 points by `zdw` - [7 comments](https://news.ycombinator.com/item?id=50973175)
+7. **[Bosch launches official heat pump APIs for local and remote access](https://developer.bosch-homecomfortgroup.com/)**
+   368 points by `n03dic0de3` - [198 comments](https://news.ycombinator.com/item?id=51005157)
 
-8. **[Woman experienced 'hibernation-like' state in winter for more than 30 years](https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter)**
-   305 points by `thunderbong` - [152 comments](https://news.ycombinator.com/item?id=50961166)
+8. **[Claude Opus 5.6 requires data retention by default](https://claude.com/changelog/claude-opus-5-6-data-retention)**
+   393 points by `borisjabes` - [198 comments](https://news.ycombinator.com/item?id=51009951)
 
-9. **[City Wikis could make the internet kinda fun again](https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again)**
-   256 points by `cookmeplox` - [83 comments](https://news.ycombinator.com/item?id=50955613)
+9. **[Linux on Apple Silicon M1-M6](https://aurorasilicon.org/)**
+   551 points by `jgoyvaerts` - [428 comments](https://news.ycombinator.com/item?id=51006486)
 
-10. **[Notes from atop the A.I. summit](https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm)**
-   256 points by `jashkenas` - [149 comments](https://news.ycombinator.com/item?id=50951469)
+10. **[Ruby 4.1 is the most memory efficient version of Ruby](https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/)**
+   141 points by `ksec` - [73 comments](https://news.ycombinator.com/item?id=50975459)

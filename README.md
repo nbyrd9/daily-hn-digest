@@ -18,36 +18,36 @@ reading, and how the rankings shifted through the day.
 
 ---
 
-## Latest snapshot - [`2026-12-22.md`](./digests/2026-12-22.md)
+## Latest snapshot - [`2026-12-23.md`](./digests/2026-12-23.md)
 
-_Captured 2026-12-22 19:13 UTC._
+_Captured 2026-12-23 00:37 UTC._
 
-1. **[Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/)**
-   742 points by `notfried` - [143 comments](https://news.ycombinator.com/item?id=51008586)
+1. **[Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt)**
+   916 points by `iamronaldo` - [508 comments](https://news.ycombinator.com/item?id=51012156)
 
-2. **[Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?](https://www.garygitton.com/notes/rattle-lineage-audit)**
-   155 points by `garygitton` - [61 comments](https://news.ycombinator.com/item?id=51010508)
+2. **[Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888)**
+   392 points by `surprisetalk` - [46 comments](https://news.ycombinator.com/item?id=51008888)
 
-3. **[Cyberattack Forces Japan's Suntory to Halt Alcohol, Food Shipments](https://japannews.yomiuri.co.jp/business/companies/20261211-363556/)**
-   54 points by `mushstory` - [12 comments](https://news.ycombinator.com/item?id=51010736)
+3. **[Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/)**
+   1262 points by `notfried` - [256 comments](https://news.ycombinator.com/item?id=51008586)
 
-4. **[Ask HN: Are you going to stop using Claude at work?](https://news.ycombinator.com/item?id=51010756)**
-   97 points by `iamdamian` - [48 comments](https://news.ycombinator.com/item?id=51010756)
+4. **[OpenRouter Introduces "Verified ZDR"](https://openrouter.ai/blog/announcements/verified-zdr/)**
+   322 points by `Seattle3503` - [136 comments](https://news.ycombinator.com/item?id=51012951)
 
-5. **[Endometriosis: A cancer-like phenomenon](https://www.intechopen.com/chapters/1241764)**
-   387 points by `Topfi` - [106 comments](https://news.ycombinator.com/item?id=51006911)
+5. **[I do not consent to be governed by AI corporations](https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/)**
+   347 points by `colingauvin` - [133 comments](https://news.ycombinator.com/item?id=51011848)
 
-6. **[Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)**
-   1541 points by `hoodied` - [463 comments](https://news.ycombinator.com/item?id=51002442)
+6. **[Mistral launching new Max-Tier: $1.8k in Vibe usage](https://mistral.ai/pricing/)**
+   111 points by `perks_12` - [28 comments](https://news.ycombinator.com/item?id=51014479)
 
-7. **[Bosch launches official heat pump APIs for local and remote access](https://developer.bosch-homecomfortgroup.com/)**
-   368 points by `n03dic0de3` - [198 comments](https://news.ycombinator.com/item?id=51005157)
+7. **[New York governor vetoes threat to the open web](https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web)**
+   260 points by `hn_acker` - [54 comments](https://news.ycombinator.com/item?id=50998293)
 
-8. **[Claude Opus 5.6 requires data retention by default](https://claude.com/changelog/claude-opus-5-6-data-retention)**
-   393 points by `borisjabes` - [198 comments](https://news.ycombinator.com/item?id=51009951)
+8. **[A woman who mapped the moon](https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/)**
+   19 points by `unpredict` - [0 comments](https://news.ycombinator.com/item?id=51016173)
 
-9. **[Linux on Apple Silicon M1-M6](https://aurorasilicon.org/)**
-   551 points by `jgoyvaerts` - [428 comments](https://news.ycombinator.com/item?id=51006486)
+9. **[The Blood programming language](https://github.com/anomalyco/blood)**
+   283 points by `closetheloopdev` - [139 comments](https://news.ycombinator.com/item?id=51013015)
 
-10. **[Ruby 4.1 is the most memory efficient version of Ruby](https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/)**
-   141 points by `ksec` - [73 comments](https://news.ycombinator.com/item?id=50975459)
+10. **[Google got Gemini back to the frontier](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/)**
+   209 points by `xnx` - [76 comments](https://news.ycombinator.com/item?id=51012173)

@@ -18,36 +18,36 @@ reading, and how the rankings shifted through the day.
 
 ---
 
-## Latest snapshot - [`2026-12-26.md`](./digests/2026-12-26.md)
+## Latest snapshot - [`2026-12-27.md`](./digests/2026-12-27.md)
 
-_Captured 2026-12-26 18:28 UTC._
+_Captured 2026-12-27 01:08 UTC._
 
 1. **[Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)**
-   263 points by `ksec` - [109 comments](https://news.ycombinator.com/item?id=51062875)
+   758 points by `ksec` - [322 comments](https://news.ycombinator.com/item?id=51062875)
 
-2. **[Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881)**
-   522 points by `thelamer` - [377 comments](https://news.ycombinator.com/item?id=51061881)
+2. **[Is buffer overflow detection already clean in Qwen3-32B?](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b)**
+   109 points by `dguard` - [21 comments](https://news.ycombinator.com/item?id=51066798)
 
-3. **[Global Blackboard service outage due to security incident](https://status.blackboard.com/incidents/c35ypdd8l8zq)**
-   64 points by `dwm` - [16 comments](https://news.ycombinator.com/item?id=51062716)
+3. **[UK Pirate Radio – Archive of British pirate radio stations](https://ukpirateradio.co.uk/)**
+   124 points by `rdmuser` - [36 comments](https://news.ycombinator.com/item?id=51066416)
 
-4. **[Pill designed to remove radioactive metals well tolerated in first human trial](https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial)**
-   26 points by `geox` - [1 comments](https://news.ycombinator.com/item?id=51055663)
+4. **[Tell HN: Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881)**
+   1256 points by `thelamer` - [922 comments](https://news.ycombinator.com/item?id=51061881)
 
-5. **[Proxmox VE flaw lets container console users run commands as root on the host](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root)**
-   18 points by `acossta` - [1 comments](https://news.ycombinator.com/item?id=51063954)
+5. **[Pill designed to remove radioactive metals well tolerated in first human trial](https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial)**
+   247 points by `geox` - [57 comments](https://news.ycombinator.com/item?id=51055663)
 
-6. **[We are investigating a security incident affecting the Gem platform](https://status.gem.com)**
-   76 points by `jequals5` - [44 comments](https://news.ycombinator.com/item?id=51061402)
+6. **[C/C++: Faster Than Light Compiler](https://rysana.com/ftlc)**
+   109 points by `magoghm` - [72 comments](https://news.ycombinator.com/item?id=51066178)
 
-7. **[Simpler, Faster, Alternative to Nix](https://namios.dev/#)**
-   222 points by `kunnbb` - [112 comments](https://news.ycombinator.com/item?id=51060641)
+7. **[The Art of the Holzhausen](https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html)**
+   22 points by `flannery` - [4 comments](https://news.ycombinator.com/item?id=51068052)
 
-8. **[The bitter lesson of biology: Compute doesn’t always win](https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology)**
-   57 points by `JohnHammersley` - [67 comments](https://news.ycombinator.com/item?id=51061657)
+8. **[Pebble mosaic found at the school where Aristotle taught Alexander the Great](https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/)**
+   159 points by `geox` - [37 comments](https://news.ycombinator.com/item?id=51057952)
 
-9. **[Building a Private AI Homelab](https://www.warman.life/blog/2026-12-25-private-ai-homelab/)**
-   18 points by `shaunatfe` - [0 comments](https://news.ycombinator.com/item?id=51053076)
+9. **[Proxmox VE flaw lets container console users run commands as root on the host](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root)**
+   138 points by `acossta` - [65 comments](https://news.ycombinator.com/item?id=51063954)
 
-10. **[Roughly Here: Finds where you are from network delay alone](https://roughlyhere.com/)**
-   31 points by `theanonymousone` - [16 comments](https://news.ycombinator.com/item?id=51053815)
+10. **[The bitter lesson of biology: Compute doesn’t always win](https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology)**
+   254 points by `JohnHammersley` - [298 comments](https://news.ycombinator.com/item?id=51061657)

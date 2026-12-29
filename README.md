@@ -18,36 +18,36 @@ reading, and how the rankings shifted through the day.
 
 ---
 
-## Latest snapshot - [`2026-12-27.md`](./digests/2026-12-27.md)
+## Latest snapshot - [`2026-12-29.md`](./digests/2026-12-29.md)
 
-_Captured 2026-12-27 09:10 UTC._
+_Captured 2026-12-29 14:37 UTC._
 
-1. **[Dav1d 1.6.0 Concorde](https://jbkempf.com/blog/2026/dav1d-1.6.0/)**
-   76 points by `ksec` - [8 comments](https://news.ycombinator.com/item?id=51071146)
+1. **[Google says attacker copied Gemini 4 Hydrogen and Carbon code](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)**
+   91 points by `acossta` - [41 comments](https://news.ycombinator.com/item?id=51104011)
 
-2. **[Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)**
-   1012 points by `ksec` - [399 comments](https://news.ycombinator.com/item?id=51062875)
+2. **[Sony updates PlayStation privacy policy with AI rules users can't opt out of](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html)**
+   333 points by `g0xA52A2A` - [193 comments](https://news.ycombinator.com/item?id=51102198)
 
-3. **[Filling arbitrary shapes with non-overlapping procedural floral patterns](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/)**
-   267 points by `ndr` - [13 comments](https://news.ycombinator.com/item?id=51065904)
+3. **[Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.](https://github.com/constantterm/gln/tree/main)**
+   50 points by `hedgehog0` - [6 comments](https://news.ycombinator.com/item?id=51103319)
 
-4. **[Meta-review identifies what works and what doesn't, to reduce crime and violence](https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and)**
-   86 points by `gmays` - [95 comments](https://news.ycombinator.com/item?id=51070087)
+4. **[Taming Reward Seeking in Inkling 2 Small and Mini](https://thinkingmachines.ai/blog/taming-reward-seeking/)**
+   66 points by `tosh` - [5 comments](https://news.ycombinator.com/item?id=51063549)
 
-5. **[Stryker – What is mutation testing?](https://stryker-mutator.io/docs/)**
-   36 points by `doodlesdev` - [13 comments](https://news.ycombinator.com/item?id=51071138)
+5. **[Those times the US military tried to shoot down the planet Venus](https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html)**
+   139 points by `vincengomes` - [40 comments](https://news.ycombinator.com/item?id=51101836)
 
-6. **[You Can't Force People to Fix Things: An Interview with Colin Percival](https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/)**
-   33 points by `luu` - [9 comments](https://news.ycombinator.com/item?id=51035138)
+6. **[Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)**
+   907 points by `matthieu_bl` - [648 comments](https://news.ycombinator.com/item?id=51097445)
 
-7. **[Revisiting Windows NT circa April 1991](https://www.pcjs.org/blog/2026/12/21/)**
-   52 points by `wewewedxfgdf` - [4 comments](https://news.ycombinator.com/item?id=51033495)
+7. **[Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis](https://github.com/constantterm/gln)**
+   67 points by `eab-` - [19 comments](https://news.ycombinator.com/item?id=51102377)
 
-8. **[Dither is a programming language for creative coding](https://dither-lang.netlify.app/)**
-   75 points by `droidjj` - [11 comments](https://news.ycombinator.com/item?id=51070142)
+8. **[Anthropic removes Claude feature that silently scanned your devices](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner)**
+   256 points by `frabjoused` - [96 comments](https://news.ycombinator.com/item?id=51101985)
 
-9. **[Intel GPU D270: Software Ready for Evolving AI Models](https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html)**
-   37 points by `peter_d_sherman` - [13 comments](https://news.ycombinator.com/item?id=51070459)
+9. **[OpenRouter for Uncensored Models](https://openuncensored.com)**
+   517 points by `mmh0000` - [176 comments](https://news.ycombinator.com/item?id=51097527)
 
-10. **[WorldFlow – Large-scale Text-to-Video Generation in Representation Space](https://tianxingwu.github.io/pages/WorldFlow/)**
-   55 points by `JDDunn9` - [4 comments](https://news.ycombinator.com/item?id=51070392)
+10. **[The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer)**
+   772 points by `airhangerf15` - [357 comments](https://news.ycombinator.com/item?id=51093131)

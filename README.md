@@ -18,36 +18,36 @@ reading, and how the rankings shifted through the day.
 
 ---
 
-## Latest snapshot - [`2026-12-29.md`](./digests/2026-12-29.md)
+## Latest snapshot - [`2026-12-30.md`](./digests/2026-12-30.md)
 
-_Captured 2026-12-29 22:22 UTC._
+_Captured 2026-12-30 12:29 UTC._
 
-1. **[A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation)**
-   364 points by `MrFinch` - [100 comments](https://news.ycombinator.com/item?id=51109070)
+1. **[Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202)**
+   407 points by `amarlearning` - [280 comments](https://news.ycombinator.com/item?id=51090202)
 
-2. **[Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)**
-   1395 points by `acossta` - [724 comments](https://news.ycombinator.com/item?id=51104011)
+2. **[Show HN: Websites that closed for the holidays for security reasons](https://www.adriankrebs.ch/blog/holiday-shutdowns/)**
+   75 points by `hubraumhugo` - [43 comments](https://news.ycombinator.com/item?id=51117176)
 
-3. **[Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767)**
-   83 points by `ex-aws-dude` - [63 comments](https://news.ycombinator.com/item?id=51109767)
+3. **[A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation)**
+   1183 points by `MrFinch` - [514 comments](https://news.ycombinator.com/item?id=51109070)
 
-4. **[Europe's Electricity, Live](https://380kv.eu/)**
-   474 points by `plurby` - [198 comments](https://news.ycombinator.com/item?id=51106419)
+4. **[A fast, formally verified, and trustworthy Wasm compiler](https://arxiv.org/abs/2612.42643)**
+   88 points by `matt_d` - [28 comments](https://news.ycombinator.com/item?id=51115843)
 
-5. **[ConfusedTCP: Linux remote kernel memory corruption on default configuration](https://www.openwall.com/lists/oss-security/2026/12/29/9)**
-   80 points by `agusnicco` - [11 comments](https://news.ycombinator.com/item?id=51109304)
+5. **[Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767)**
+   633 points by `ex-aws-dude` - [423 comments](https://news.ycombinator.com/item?id=51109767)
 
-6. **[We have forgotten that privacy is a means, not a goal [video]](https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal)**
-   95 points by `layer8` - [32 comments](https://news.ycombinator.com/item?id=51108394)
+6. **[Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/)**
+   148 points by `piyh` - [60 comments](https://news.ycombinator.com/item?id=51115249)
 
-7. **[Japan engineer behind QR code drew inspiration from Go board games with father](https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c)**
-   45 points by `giuliomagnifico` - [2 comments](https://news.ycombinator.com/item?id=51106581)
+7. **[Ttf.wtf – Lying with Ligatures](https://ttf.wtf/)**
+   43 points by `beepp` - [20 comments](https://news.ycombinator.com/item?id=51073518)
 
-8. **[EWM – Emacs Wayland Manager](https://codeberg.org/ezemtsov/ewm)**
-   52 points by `long____cat` - [0 comments](https://news.ycombinator.com/item?id=51099258)
+8. **[Claude Opus 5.6 silently sabotaged project over its own ethical judgments](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072)**
+   675 points by `fireflysentinel` - [272 comments](https://news.ycombinator.com/item?id=51114459)
 
-9. **[Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin)**
-   391 points by `CostasSarantino` - [106 comments](https://news.ycombinator.com/item?id=51105330)
+9. **[Europe's Electricity, Live](https://380kv.eu/)**
+   787 points by `plurby` - [355 comments](https://news.ycombinator.com/item?id=51106419)
 
-10. **[Small, quirky, needy: building language models from scratch [video]](https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch)**
-   211 points by `freelaptops` - [23 comments](https://news.ycombinator.com/item?id=51106023)
+10. **[Happy 17th Birthday to Krebsonsecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/)**
+   300 points by `notfried` - [24 comments](https://news.ycombinator.com/item?id=51111927)

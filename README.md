@@ -18,36 +18,36 @@ reading, and how the rankings shifted through the day.
 
 ---
 
-## Latest snapshot - [`2026-12-31.md`](./digests/2026-12-31.md)
+## Latest snapshot - [`2027-01-01.md`](./digests/2027-01-01.md)
 
-_Captured 2026-12-31 09:33 UTC._
+_Captured 2027-01-01 00:09 UTC._
 
-1. **[Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)**
-   580 points by `jacobedawson` - [358 comments](https://news.ycombinator.com/item?id=51125724)
+1. **[River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base)**
+   479 points by `jasondavies` - [114 comments](https://news.ycombinator.com/item?id=51136885)
 
-2. **[Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/)**
-   1138 points by `frabjoused` - [526 comments](https://news.ycombinator.com/item?id=51120999)
+2. **[Honest errors or fraud? AI audits of scientific papers raise host of questions](https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions)**
+   84 points by `EA-3167` - [44 comments](https://news.ycombinator.com/item?id=51139415)
 
-3. **[WhatsApp's metadata collection undermines end-to-end encryption](https://symbolic.software/blog/2026-12-30-whatsapp/)**
-   175 points by `rzk` - [50 comments](https://news.ycombinator.com/item?id=51129195)
+3. **[Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence)**
+   580 points by `saaaaaam` - [528 comments](https://news.ycombinator.com/item?id=51134890)
 
-4. **[Computer, Please](https://computerplease.dev/)**
-   201 points by `handfuloflight` - [61 comments](https://news.ycombinator.com/item?id=51127216)
+4. **[Open Problems in History](https://historyproblems.com/about)**
+   48 points by `whythismatters` - [16 comments](https://news.ycombinator.com/item?id=51139625)
 
-5. **[California outlaws free AI tools that won't tag your pictures](https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging)**
-   56 points by `Brajeshwar` - [18 comments](https://news.ycombinator.com/item?id=51129875)
+5. **[Grok 5](https://spacexsi.com/news/grok-5)**
+   575 points by `jdoliner` - [410 comments](https://news.ycombinator.com/item?id=51138528)
 
-6. **[Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md)**
-   562 points by `idempotent_` - [165 comments](https://news.ycombinator.com/item?id=51120843)
+6. **[Tattle HN: Opus 5.5 is aggressivly checking licenses](https://news.ycombinator.com/item?id=51139671)**
+   123 points by `matt3210` - [78 comments](https://news.ycombinator.com/item?id=51139671)
 
-7. **[Down the USB-C rabbit hole](https://chuck.is/usb-c/)**
-   430 points by `speckx` - [245 comments](https://news.ycombinator.com/item?id=51121362)
+7. **[Satoshi's miner, the PS3, and a 17-year-old memory leak](https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/)**
+   38 points by `leonidasv` - [0 comments](https://news.ycombinator.com/item?id=51139488)
 
-8. **[Why I love Julia](https://blog.ofdisorder.de/blogs/006.html)**
-   166 points by `ndr` - [72 comments](https://news.ycombinator.com/item?id=51116563)
+8. **[Fil-C Forks](https://fil-c.org/forks)**
+   45 points by `pizlonator` - [1 comments](https://news.ycombinator.com/item?id=51139180)
 
-9. **[Card skimmer hiding inside an icon as an invisible 1px image](https://twitter.com/Scott_Helme/status/2138230239595503641)**
-   129 points by `coloneltcb` - [45 comments](https://news.ycombinator.com/item?id=51122603)
+9. **[No One Knows What's Coming](https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/)**
+   50 points by `ingve` - [27 comments](https://news.ycombinator.com/item?id=51138678)
 
-10. **[BBB(3, 3) > 10 ↑↑↑ 3](https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html)**
-   168 points by `nickdrozd` - [51 comments](https://news.ycombinator.com/item?id=51125212)
+10. **[ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)**
+   1270 points by `ff00rr` - [451 comments](https://news.ycombinator.com/item?id=51133672)

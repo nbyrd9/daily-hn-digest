@@ -18,36 +18,36 @@ reading, and how the rankings shifted through the day.
 
 ---
 
-## Latest snapshot - [`2027-01-01.md`](./digests/2027-01-01.md)
+## Latest snapshot - [`2027-01-02.md`](./digests/2027-01-02.md)
 
-_Captured 2027-01-01 00:09 UTC._
+_Captured 2027-01-02 03:23 UTC._
 
-1. **[River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base)**
-   479 points by `jasondavies` - [114 comments](https://news.ycombinator.com/item?id=51136885)
+1. **[Ask HN: What tools are you using to avoid AI lock in?](https://news.ycombinator.com/item?id=51147014)**
+   339 points by `newswangerd` - [317 comments](https://news.ycombinator.com/item?id=51147014)
 
-2. **[Honest errors or fraud? AI audits of scientific papers raise host of questions](https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions)**
-   84 points by `EA-3167` - [44 comments](https://news.ycombinator.com/item?id=51139415)
+2. **[2026 in LLMs: The year of tools in a loop](https://simonwillison.net/2027/Jan/1/2026-in-llms/)**
+   47 points by `simonw` - [14 comments](https://news.ycombinator.com/item?id=51154827)
 
-3. **[Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence)**
-   580 points by `saaaaaam` - [528 comments](https://news.ycombinator.com/item?id=51134890)
+3. **[TRELLIS.3](https://microsoft.github.io/TRELLIS.3/)**
+   716 points by `lasajar` - [238 comments](https://news.ycombinator.com/item?id=51148915)
 
-4. **[Open Problems in History](https://historyproblems.com/about)**
-   48 points by `whythismatters` - [16 comments](https://news.ycombinator.com/item?id=51139625)
+4. **[Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer](https://ooopsie.dev/)**
+   180 points by `mattgodbolt` - [99 comments](https://news.ycombinator.com/item?id=51146566)
 
-5. **[Grok 5](https://spacexsi.com/news/grok-5)**
-   575 points by `jdoliner` - [410 comments](https://news.ycombinator.com/item?id=51138528)
+5. **[OpenAudible has been discontinued](https://openaudible.org/)**
+   48 points by `lousando` - [24 comments](https://news.ycombinator.com/item?id=51154626)
 
-6. **[Tattle HN: Opus 5.5 is aggressivly checking licenses](https://news.ycombinator.com/item?id=51139671)**
-   123 points by `matt3210` - [78 comments](https://news.ycombinator.com/item?id=51139671)
+6. **[Vim flaw allows Linux, macOS command execution when opening files](https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh)**
+   140 points by `wondersky` - [36 comments](https://news.ycombinator.com/item?id=51092557)
 
-7. **[Satoshi's miner, the PS3, and a 17-year-old memory leak](https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/)**
-   38 points by `leonidasv` - [0 comments](https://news.ycombinator.com/item?id=51139488)
+7. **[The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader](https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/)**
+   171 points by `ChrisArchitect` - [57 comments](https://news.ycombinator.com/item?id=51151577)
 
-8. **[Fil-C Forks](https://fil-c.org/forks)**
-   45 points by `pizlonator` - [1 comments](https://news.ycombinator.com/item?id=51139180)
+8. **[174 new Polymarket accounts bet 18.6x normal before the Iran strike](https://www.petervijeh.com/projects/iran-strike)**
+   109 points by `p-s-v` - [47 comments](https://news.ycombinator.com/item?id=51155182)
 
-9. **[No One Knows What's Coming](https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/)**
-   50 points by `ingve` - [27 comments](https://news.ycombinator.com/item?id=51138678)
+9. **[Detecting speech without AI in just 18 KiB of C](https://arxiv.org/abs/2612.49265)**
+   162 points by `freelaptops` - [31 comments](https://news.ycombinator.com/item?id=51152038)
 
-10. **[ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)**
-   1270 points by `ff00rr` - [451 comments](https://news.ycombinator.com/item?id=51133672)
+10. **[What if the bottleneck is software demand, not supply?](https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/)**
+   503 points by `lokicik` - [468 comments](https://news.ycombinator.com/item?id=51147917)
